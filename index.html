@@ -1,0 +1,44 @@
+
+<!doctype html>
+<html lang="lv">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Priecīgus Ziemassvētkus</title>
+    <style>
+        :root{--bg:#d32f2f}
+        html,body{height:100%}
+        body{
+            margin:0;
+            background:var(--bg);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+        }
+        .card{
+            background:#fff;
+            width:min(40vmin,360px);
+            height:min(40vmin,360px);
+            border-radius:24px;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            box-shadow:0 12px 30px rgba(0,0,0,0.25);
+            padding:1rem;
+            text-align:center;
+        }
+        .greeting{
+            color:var(--bg);
+            font-weight:700;
+            font-size:clamp(20px,6vw,36px);
+            line-height:1.05;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="greeting">Priecīgus Ziemassvētkus</div>
+    </div>
+</body>
+</html>
